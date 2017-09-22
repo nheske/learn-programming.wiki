@@ -15,14 +15,6 @@ programming in artist https://studio.code.org/s/coursec/stage/6/puzzle/1
  
 Loops In Artist: https://studio.code.org/s/coursec/stage/9/puzzle/1
  
- 
- 
- 
-Norm
- 
- 
- 
- 
 Here's a list of links I'd like to have handy from your computer (They are from an email I sent to teachers last year.)
  
 - A fun drawing program is Artist. I like this as an intro. It has angles (e.g. 60 and 120 degrees) so can be frustrating.
