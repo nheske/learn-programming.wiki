@@ -3,6 +3,11 @@ Welcome to the learn-programming wiki!
 * [Intro To Javascript](https://github.com/CoderDojoGitHub/intro-to-javascript/blob/master/README.md)
 * [jsbin Javascript tester](http://jsbin.com)
 
+
+2nd Class:
+* Guess My Number
+*
+
 9/22/17 Grant coding intro:
 * Motivational 1 min video https://www.youtube.com/watch?v=_IiPLtP-jm8&feature=youtu.be
 * Motivational 2 min video https://www.youtube.com/watch?v=FC5FbmsH4fw&feature=youtu.be
