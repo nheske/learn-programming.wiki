@@ -2,6 +2,7 @@ Welcome to the learn-programming wiki!
 
 * [Intro To Javascript](https://github.com/CoderDojoGitHub/intro-to-javascript/blob/master/README.md)
 * [jsbin Javascript tester](http://jsbin.com)
+* [Artist and more](https://code2create.wordpress.com/)
 
 
 2nd Class:
