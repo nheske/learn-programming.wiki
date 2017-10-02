@@ -4,6 +4,7 @@ Welcome to the learn-programming wiki!
 * [jsbin Javascript tester](http://jsbin.com)
 * [Artist and more](https://code2create.wordpress.com/)
 
+* Unplugged Activities from Teaching London](https://teachinglondoncomputing.org/resources/inspiring-unplugged-classroom-activities/) 
 
 2nd Class:
 * Guess My Number
