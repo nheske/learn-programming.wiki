@@ -28,10 +28,11 @@ Random number generator
 
 
 Here's what you need to focus on to be an awesome parent:
-Gardener not carpenter: Your job is to provide a safe space to grow, not to systematically build Frankenstein.
-Under 6, they need play: Having an imaginary friend who happens to be a dragon named "Larry" is a good thing.
-School-age kids need teaching: Help them build skills. Cooking, good. Bartending, not so good.
-Teenagers need apprenticeships: They need to learn how to learn without you. And that means real world experience.
+**Gardener not carpenter:** 
+* Your job is to provide a safe space to grow, not to systematically build Frankenstein.
+* Under 6, they need play: Having an imaginary friend who happens to be a dragon named "Larry" is a good thing.
+* School-age kids need teaching: Help them build skills. Cooking, good. Bartending, not so good.
+* Teenagers need apprenticeships: They need to learn how to learn without you. And that means real world experience.
 
 survey of code languages:
 JavaScript
